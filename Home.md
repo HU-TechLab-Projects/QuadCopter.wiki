@@ -1,6 +1,7 @@
 # PixHawk controller met ardupilot support
 * [(1/5) PixHawk Video Series - Simple initial setup, config and calibration](https://www.youtube.com/watch?v=uH2iCRA9G7k)
 * Oude RoboRescue Wiki (locatie onbekend, wordt aan gewerkt)
+* [Oude GitHub RoboRescue 2015](https://github.com/madmilla/THO78-Roborescue)
 * [Robo Rescue](https://www.youtube.com/feed/subscriptions/UCMj4g4wK9UIp_f_tx1Q3MEw)
 * [Building the quadcopter v0.1](https://www.youtube.com/watch?v=hgFKbqaeJcw)
 
